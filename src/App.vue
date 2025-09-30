@@ -275,7 +275,7 @@
                 </div>
               </div>
                 <div class="text-center">
-                  <a href="https://github.com/VictorKipruto/kcb-buni-api" target="_blank" rel="noopener noreferrer"
+                  <a href="https://github.com/Kiprutov/kcb-buni-api" target="_blank" rel="noopener noreferrer"
                     class="inline-flex items-center justify-center text-gray-500 hover:text-blue-600 transition-colors">
                     <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24">
                       <path
